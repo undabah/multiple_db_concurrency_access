@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/netflix_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jdbc:
+    template:
+      query-timeout: 30
+
+server:
+  port: 8080
